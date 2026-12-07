@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Luigi Fontana
 - :mortar_board: I'm a Computer Engineer
-- 👀 I’m interested in cybersecurity,blockchains and peer to peer networks.
+- 👀 I work as a Cybersecurity Engineer and have a strong passion for Artificial Intelligence and emerging technologies.
 - 📫 Reach me -> https://www.linkedin.com/in/luigi-fontana-396479279/
 
 
